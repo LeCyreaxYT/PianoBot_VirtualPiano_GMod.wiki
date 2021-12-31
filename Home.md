@@ -4,7 +4,7 @@ Hier sind Getestete Songs die Funktionieren:
 
 ## BABY DON’T CRY (EXO)
 
-``Version: 1.0
+```Version: 1.0
 DELAYS
 0
 CUSTOM NOTES
@@ -39,7 +39,7 @@ NOTES
 [i2] t y i o i u i
 [i2] u t i||[i5] u t i||[i^] e E i||[wi6] T u p o i u i
 [i2] u t i||[i5] u t i||[i^] e E i||[i6] s p o i o u|[g9] f s g||[wg] f s g||[gE] p P g||[oge] S f j h g f g
-[g9] f s g||[wg] f s g||[gE] p P g||[oge] S f j h g f``
+[g9] f s g||[wg] f s g||[gE] p P g||[oge] S f j h g f```
 
 * **IT’S HARD TO SAY GOODBYE**
 * **METALMANCY (CRYPT OF THE NECRODANCER)**
