@@ -4,7 +4,8 @@ Hier sind Getestete Songs die Funktionieren:
 
 ## BABY DON’T CRY (EXO)
 
-```Version: 1.0
+```
+Version: 1.0
 DELAYS
 0
 CUSTOM NOTES
@@ -40,6 +41,7 @@ NOTES
 [i2] u t i||[i5] u t i||[i^] e E i||[wi6] T u p o i u i
 [i2] u t i||[i5] u t i||[i^] e E i||[i6] s p o i o u|[g9] f s g||[wg] f s g||[gE] p P g||[oge] S f j h g f g
 [g9] f s g||[wg] f s g||[gE] p P g||[oge] S f j h g f
+```
 
 ## IT’S HARD TO SAY GOODBYE
 
@@ -114,6 +116,7 @@ NOTES
 [vu] a f h|f x v
 [ic] s g j|g x z
 [xt] o [sc] [xf] [xu] [za] [lf] h [kf]| |j|[je] u p s f j f x j|[xeb]
+```
 
 ## METALMANCY (CRYPT OF THE NECRODANCER)
 
@@ -200,6 +203,7 @@ NOTES
 [H73][73]3[73][z5]5l5
 [j6]6666666666665653333333333355555$$$$
 66666666666665653333333333355555$$$$
+```
 
 ## MY LIFE IS GOING ON (MONEY HEIST - Buggy)
 
@@ -255,6 +259,7 @@ p a r a y || I |r || u |[Od] f d S
 7 Q r 7 Q r
 0 W r 0 W r
 [wya] | S [wyd] | f | [euTS] |p S a p | [Irak]
+```
 
 ## SCREAM (EXO)
 
@@ -308,3 +313,4 @@ l z [xu]ps| z l [yk]oa||h
 [ypg] i [xd] i [zw] y [la] [yk]
 [je] u [sp] [ua] p||u
 [i4] 8 [se] 8 [a9] w [yo]|[rpe5] t u a p| |x| n| n
+```
