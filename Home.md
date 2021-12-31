@@ -258,7 +258,7 @@ p a r a y || I |r || u |[Od] f d S
 3 7 0 3 7 0
 7 Q r 7 Q r
 0 W r 0 W r
-[wya] | S [wyd] | f | [euTS] |p S a p | [Irak]
+[wya] | S [wyd] | f | [euTS] |p S a xp | [Irak]
 ```
 
 ## SCREAM (EXO)
