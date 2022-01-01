@@ -1,8 +1,9 @@
-## Willkommen zu dir Startseite von **PianoBot_VirtualPiano_GMod**
+Willkommen zu dir Startseite von **PianoBot_VirtualPiano_GMod**
+Hier sind Getestete Songs die Funktionieren:
 
-### Hier sind Getestete Songs die Funktionieren:
+***
 
-### * BABY DON’T CRY (EXO)
+### BABY DON’T CRY (EXO)
 
 ```
 Version: 1.0
@@ -43,7 +44,9 @@ NOTES
 [g9] f s g||[wg] f s g||[gE] p P g||[oge] S f j h g f
 ```
 
-### * IT’S HARD TO SAY GOODBYE
+***
+
+### IT’S HARD TO SAY GOODBYE
 
 ```
 Version: 1.0
@@ -117,8 +120,9 @@ NOTES
 [ic] s g j|g x z
 [xt] o [sc] [xf] [xu] [za] [lf] h [kf]| |j|[je] u p s f j f x j|[xeb]
 ```
+***
 
-### * METALMANCY (CRYPT OF THE NECRODANCER)
+### METALMANCY (CRYPT OF THE NECRODANCER)
 
 ```
 Version: 1.0
@@ -204,8 +208,9 @@ NOTES
 [j6]6666666666665653333333333355555$$$$
 66666666666665653333333333355555$$$$
 ```
+***
 
-### * MY LIFE IS GOING ON (MONEY HEIST - Buggy)
+### MY LIFE IS GOING ON (MONEY HEIST - Buggy)
 
 ```
 Version: 1.0
@@ -260,8 +265,9 @@ p a r a y || I |r || u |[Od] f d S
 0 W r 0 W r
 [wya] | S [wyd] | f | [euTS] |p S a xp | [Irak]
 ```
+***
 
-### * SCREAM (EXO)
+### SCREAM (EXO)
 
 ```
 Version: 1.0
@@ -314,3 +320,5 @@ l z [xu]ps| z l [yk]oa||h
 [je] u [sp] [ua] p||u
 [i4] 8 [se] 8 [a9] w [yo]|[rpe5] t u a p| |x| n| n
 ```
+
+***
