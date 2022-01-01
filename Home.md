@@ -1,8 +1,8 @@
-# Willkommen zu dir Startseite von **PianoBot_VirtualPiano_GMod**
+## Willkommen zu dir Startseite von **PianoBot_VirtualPiano_GMod**
 
-# Hier sind Getestete Songs die Funktionieren:
+### Hier sind Getestete Songs die Funktionieren:
 
-## BABY DON’T CRY (EXO)
+### BABY DON’T CRY (EXO)
 
 ```
 Version: 1.0
@@ -43,7 +43,7 @@ NOTES
 [g9] f s g||[wg] f s g||[gE] p P g||[oge] S f j h g f
 ```
 
-## IT’S HARD TO SAY GOODBYE
+### IT’S HARD TO SAY GOODBYE
 
 ```
 Version: 1.0
@@ -118,7 +118,7 @@ NOTES
 [xt] o [sc] [xf] [xu] [za] [lf] h [kf]| |j|[je] u p s f j f x j|[xeb]
 ```
 
-## METALMANCY (CRYPT OF THE NECRODANCER)
+### METALMANCY (CRYPT OF THE NECRODANCER)
 
 ```
 Version: 1.0
@@ -205,7 +205,7 @@ NOTES
 66666666666665653333333333355555$$$$
 ```
 
-## MY LIFE IS GOING ON (MONEY HEIST - Buggy)
+### MY LIFE IS GOING ON (MONEY HEIST - Buggy)
 
 ```
 Version: 1.0
@@ -261,7 +261,7 @@ p a r a y || I |r || u |[Od] f d S
 [wya] | S [wyd] | f | [euTS] |p S a xp | [Irak]
 ```
 
-## SCREAM (EXO)
+### SCREAM (EXO)
 
 ```
 Version: 1.0
